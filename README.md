@@ -1,16 +1,24 @@
-# React + Vite
+#Author:- Pooja Mishra
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+This is a food delivery web application frontend built using React (with Vite). The project focuses on building a modern, responsive, and component-based user interface where users can browse food items, filter them by categories, and interact with a smooth UI experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application uses Context API for state management, making data flow efficient and avoiding prop drilling. The UI is structured using reusable components to keep the code modular and scalable.
 
-## React Compiler
+-> Technologies Used
+.) React (Vite)
+.)JavaScript (ES6+)
+.)Context API (State Management)
+.)HTML5 & CSS3
+.)Component-based architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-> It demonstrates how:
 
-## Expanding the ESLint configuration
+.)Users can browse items based on categories
+.)Dynamic filtering improves user experience
+.)Modular frontend design supports scalability for large applications
+.)State management ensures smooth data handling across components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live Demo
+Check out the live project here:  
+https://puffy-plate.netlify.app/
